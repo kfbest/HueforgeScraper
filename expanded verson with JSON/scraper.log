@@ -1,0 +1,12 @@
+2025-07-05 15:59:11,752 - ERROR - JSON decode error in model_sources.json: Expecting ',' delimiter: line 23 column 5 (char 518). Backing up and reinitializing.
+2025-07-05 15:59:11,753 - INFO - Backed up malformed JSON to model_sources.json.backup
+2025-07-05 15:59:11,753 - INFO - Scanning creator: BusyKikiBee
+2025-07-05 15:59:11,757 - INFO - Applicable driver not found; attempting to install with Selenium Manager (Beta)
+2025-07-05 16:04:30,406 - WARNING - JSON file not found: model_sources.json. Initializing empty data.
+2025-07-05 16:04:30,407 - INFO - Scanning creator: BusyKikiBee
+2025-07-05 16:05:10,022 - WARNING - JSON file not found: model_sources.json. Initializing empty data.
+2025-07-05 16:05:10,023 - INFO - Scanning creator: BusyKikiBee
+2025-07-05 16:05:17,792 - INFO - patching driver executable /Users/kalebbest/Library/Application Support/undetected_chromedriver/undetected_chromedriver
+2025-07-05 16:06:59,668 - INFO - Scanning creator: CanadianGamer
+2025-07-05 16:07:06,956 - INFO - patching driver executable /Users/kalebbest/Library/Application Support/undetected_chromedriver/undetected_chromedriver
+2025-07-05 16:11:24,962 - WARNING - No results to export.

@@ -1,0 +1,32 @@
+{
+    "creators": [
+        {
+            "name": "BusyKikiBee",
+            "urls": [
+                {
+                    "url": "https://makerworld.com/en/models/1001007-mystic-beauty",
+                    "scraped": true
+                },
+                {
+                    "url": "https://makerworld.com/en/models/1032774-obi-wan-kenobi-star-wars-hueforge",
+                    "scraped": false
+                }
+            ]
+        },
+        {
+            "name": "grecdel",
+            "urls": [
+                {
+                    "url": "https://makerworld.com/en/models/160497-batman-hueforge",
+                    "scraped": false
+                }
+            ]
+        }
+    ],
+    "manual_urls": [
+        {
+            "url": "https://makerworld.com/en/models/1512241-totoro-night",
+            "scraped": false
+        }
+    ]
+}

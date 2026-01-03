@@ -1,0 +1,30 @@
+Possible improvements.
+
+* Handling bookmarks and puzzles where there are multiple different filament/swap instructions
+* Logging all URLs in a separate file and marking them as successful or not
+* using above file to speed things up for future scrapings
+* Use file to create a list of all creators that it will scrape
+* have above list also be able to include manual URLs (for creators that don't have many hueforges, or that user only wants a few of them)
+* Improve scraping to handle more variations of text contents / formatting
+* multi-threading / preloading? Something to speed it up
+* ability to interface directly with google sheets
+* Handle posted dates <24 hours ago (because MW shows "XX Hours Ago" vs. a date)
+* Ability to schedule this to trigger weekly and post directly into Google sheets
+* Thangs, Thingiverse, Printables, Patreon support
+* be able to handle different "<spanstyle="color:#000000">" related entries for filament colors. Here are some pages with that issue. 
+		https://makerworld.com/en/models/883588-charlie-brown-and-snoopy
+		https://makerworld.com/en/models/876530-eevee-moon-pokemon-hueforge
+		https://makerworld.com/en/models/873894-pup-and-kitty-napping
+		https://makerworld.com/en/models/573050-puzzle-tampa-bay-buccaneers-nfl
+		https://makerworld.com/en/models/595081-dallas-cowboys-puzzle-lid
+		https://makerworld.com/en/models/602765-stitchpool-puzzle-lid
+		https://makerworld.com/en/models/604326-elemental-fairy-earth-puzzle-lid
+		https://makerworld.com/en/models/604338-monkey-d-luffy-puzzle-lid
+		https://makerworld.com/en/models/632593-scarlet-witch-puzzle-box-lid
+		https://makerworld.com/en/models/637991-bush-viper-snake-puzzle-box-lid
+		https://makerworld.com/en/models/641513-minions-banana-scramble-puzzle-box-lid
+		https://makerworld.com/en/models/681545-wave-puzzle-box-lid-inspired-by-kanagawa
+		https://makerworld.com/en/models/720606-frosty-the-snowman-sledding-puzzle-box-lid
+		https://makerworld.com/en/models/772671-eeyore-puzzle-box-lid
+		https://makerworld.com/en/models/820365-link-master-sword-puzzle-box-lid
+		https://makerworld.com/en/models/861209-the-grinch-and-max-puzzle-box-lid

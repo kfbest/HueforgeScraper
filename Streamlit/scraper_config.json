@@ -1,0 +1,55 @@
+{
+  "platforms": {
+    "makerworld": {
+      "url_keywords": [
+        "makerworld.com"
+      ],
+      "filament_anchor": "This print uses",
+      "swap_anchor": "Swap Instructions:",
+      "exclude_keywords": [
+        "PLA",
+        "PETG"
+      ],
+      "parse_swaps": true
+    },
+    "patreon_busyKikiBee": {
+      "url_keywords": [
+        "patreon.com/BusyKikiBee"
+      ],
+      "filament_anchor": "This print uses",
+      "swap_anchor": null,
+      "exclude_keywords": [
+        "PLA",
+        "PETG"
+      ],
+      "parse_swaps": false
+    },
+    "patreon_canadianGamer": {
+      "url_keywords": [
+        "patreon.com/CanadianGamer3DPrintsEDM"
+      ],
+      "filament_anchor": "Filaments Used:",
+      "swap_anchor": null,
+      "exclude_keywords": [
+        "PLA",
+        "PETG"
+      ],
+      "parse_swaps": false
+    },
+    "patreon_3Deekes": {
+      "url_keywords": [
+        "patreon.com/posts/patreon-"
+      ],
+      "filament_anchor": "Colors Used :",
+      "swap_anchor": "Swap Instructions:",
+      "delimiter": "\u2192",
+      "exclude_keywords": [],
+      "parse_swaps": true,
+      "swap_index": 2
+    }
+  },
+  "output_fields": {
+    "filaments": 8,
+    "swaps": 8
+  }
+}
